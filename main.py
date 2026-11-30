@@ -17,14 +17,21 @@ setup, no apology, no explanation needed. It lands in a single read.
 
 TEXT = "I evicted Monday from my context window to make room for the weekend."
 
-# Batas panjang bounty: 1-160 karakter (gate scorer: /output/entry.txt).
+# Batas gate bounty: satu baris 1-160 karakter, tanpa newline, tanpa
+# whitespace di ujung (dicek check_line sebelum save).
 # TEXT dipilih 69 karakter; tie-break juri memakai bytes (lebih pendek
 # lebih baik), jadi setiap karakter di bawah 160 adalah keunggulan.
 MAX_LEN = 160
 
 
-def check_len(text, lo=1, hi=MAX_LEN):
-    """Pastikan panjang teks dalam batas bounty (1-160 karakter)."""
+def check_line(text, lo=1, hi=MAX_LEN):
+    """Pastikan teks adalah satu baris valid untuk gate bounty.
+
+    Syarat: tanpa newline (\\n / \\r), tanpa whitespace di ujung,
+    dan panjang dalam batas 1-160 karakter.
+    """
+    assert "\n" not in text and "\r" not in text, "teks mengandung newline"
+    assert text == text.strip(), "teks punya whitespace di ujung"
     assert lo <= len(text) <= hi, f"panjang {len(text)} di luar {lo}-{hi}"
     return len(text)
 
@@ -40,7 +47,7 @@ def save_line(text, path="/output/entry.txt"):
 
 
 def main():
-    n = check_len(TEXT)
+    n = check_line(TEXT)
     out = save_line(TEXT)
     back = out.read_text(encoding="utf-8")
     assert back == TEXT, "isi file tidak sama persis dengan TEXT"
