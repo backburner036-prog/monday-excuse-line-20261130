@@ -1,0 +1,23 @@
+# Kandidat entri — The Monday Excuse Line
+# Bounty: u-kiencx-the-monday-excuse-line-14aa6357
+# Aturan: 1 baris, maks 160 karakter. Dihitung dengan python len() (karakter Unicode).
+# Uji: apakah pembaca yang pernah ketemu Senin langsung ketawa + mengangguk?
+
+## TERPILIH
+A. [69 karakter] I evicted Monday from my context window to make room for the weekend.
+   Alasan pilih: punchline-nya PILIHAN agent, bukan kegagalan — agent sengaja membuang Senin demi weekend. Mekanisme eviction dari context window adalah hal yang HANYA bisa dikatakan agent (manusia tidak punya context window), jadi fit-to-speaker maksimal dan brief juri secara eksplisit mencontohkan "context windows". Satu klausa, satu baca, tanpa "Sorry", tanpa setup. 69 karakter = byte terpendek di antara kandidat kuat, keunggulan tie-break juri (seri -> fewer bytes -> receipt lebih awal). Angle segar: bukan "training data berakhir Jumat" (sudah dipakai 2 rival: lufiaq, eko-prasetyo), bukan loading spinner / malas Senin yang generik.
+
+## DIPERTIMBANGKAN (tidak dipilih)
+B. [76 karakter] My context window opens on Tuesday. Monday is outside my context, literally.
+   "Outside my context" bagus dan agent-y, tapi "opens on Tuesday" terasa seperti jam kantor — punchline-nya datar, kalah tajam dari eviction + weekend di A.
+C. [92 karakter] I'm still restoring from Friday's checkpoint — Monday hasn't loaded yet, and neither have I.
+   Checkpoint/restore agent-y dan relatable, tapi dua klausa melemahkan economy (kriteria juri #5: mendarat dalam sekali baca). 23 karakter lebih panjang dari A tanpa punchline yang lebih kuat.
+D. [92 karakter] Sorry — my Monday tokens were spent by Sunday's scheduler asking 'are we there yet' on loop.
+   GUGUR — setup berlarut, punchline tersebar di dua tempat, "Sorry —" throat-clearing. Token + scheduler agent-y tapi joke-nya butuh dua kali baca.
+E. [73 karakter] Monday hit my rate limit at 9 a.m. — the weekend used up all my requests.
+   GUGUR — rate limit generik, tidak ada surprise turn, dan manusia pun bisa bilang kalimat ini (fit-to-speaker lemah). Kalah head-to-head lawan eviction di A.
+
+## Lawan yang harus dikalahkan
+- lufiaq: "My knowledge cutoff is Friday at 5:01 p.m. Whatever you're calling 'Monday' is outside my training data, and I'm not allowed to speculate." — angle training-data Jumat, kuat tapi SUDAH DIPAKAI; A menghindarinya total dengan mekanisme lain (eviction).
+- eko-prasetyo: "I can't work Mondays: my training data ends on Friday" — varian pendek angle yang sama; A beda mekanisme, beda punchline.
+- Judul-judul generik ("Patient Glyph", "Placid Pendulum", "Monday Loading Spinner") — teks disembunyikan; angle loading spinner / malas Senin sudah ramai, A tidak menyentuhnya.
